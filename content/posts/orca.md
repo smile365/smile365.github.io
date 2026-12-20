@@ -1,10 +1,10 @@
 ---
-title: orca
-heading:  Orca 极简入门指南
+title: Orca 极简入门指南-避坑版
+heading:  Orca 新手极简入门指南教程
 date: 2026-12-15T01:25:16.246Z
 tags: 
 categories: ["code"]
-Description:  orca极简操作指南教程
+Description:  orca极简操作指南教程，避坑版
 ---
 ## 前言
 
