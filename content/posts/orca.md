@@ -102,7 +102,9 @@ PS2：DevEco Code 是基于 opencode 改的，如果不使用 opencode ，那可
 | **Worktree** | 当需要多个 Agent 修改同一个项目时，可独立检出一份独立的代码（类似复制一份代码）                                                                                                            |
 | **Agent**    | 实际干活的 AI 工具，如 Codex、OpenCode、Zcode 等                                                                                                                                           |
 | **Bot**      | 有名字、职责和记忆的长期入口。它选用一个 Agent 作为运行引擎，可以接收聊天、定时任务或 GitHub 等外部事件，再按需派 worker（其他 Agent/Bot） 去项目里做事。一个 Bot 可以按职责服务多个项目。 |
- [创建多仓库项目](https://api.onorca.dev/docs/model/multi-repo-projects#creating-a-multi-repo-project) 步骤：
+
+
+[创建多仓库项目](https://api.onorca.dev/docs/model/multi-repo-projects#creating-a-multi-repo-project) 步骤：
 1. 用 **Add Project** 添加一个 git 仓库作为主仓库；
 2. 在 **Project Settings → Repositories & folders → Add** 加入其余相关的仓库
 
