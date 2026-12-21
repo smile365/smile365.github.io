@@ -33,6 +33,8 @@ Description:  鸿蒙 app 开发和上架。开发‘相册瘦身’鸿蒙 app �
 
 ## App备案
 
+**流程：** 云厂商初审 -- [短信核验](https://cloud.tencent.com/document/product/243/13435?from=console_document_search#validationStep) 
+
 纯离线版本不需要备案，AGC 上架时选择 “ APP 为单机 APP” 即可。
 
 有联网功能需要办理 APP 备案（常说的 APP ICP 备案），不是直接找工信部，而是通过服务器接入商代备案。安卓版、鸿蒙版、iOS 版需要分别备案。服务器在哪家云厂商，就在哪家的备案系统提交。
@@ -59,6 +61,8 @@ Description:  鸿蒙 app 开发和上架。开发‘相册瘦身’鸿蒙 app �
 2026年12 月19 日 
 
 ```
+
+
 
 ## 总结
 
