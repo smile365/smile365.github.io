@@ -1,5 +1,5 @@
 ---
-title: http-forward
+title: 任意 http 端口动态转发
 heading:  
 date: 2026-12-27T07:20:27.277Z
 tags: 
@@ -200,6 +200,7 @@ http {
     lua_shared_dict dyn_cache 20m;
 
     resolver 8.8.8.8 ipv6=off;
+	client_max_body_size 16m; # 限制上传文件大小
 
     server {
         listen 4343;
